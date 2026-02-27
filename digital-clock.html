@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital-Clock</title>
+</head>
+<style>
+    html, body{
+    height:100%;
+    margin:0;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg, black 50%, red 100%);
+}
+
+.container{
+    position:relative;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    border:3px solid red;
+    backdrop-filter:blur(25px);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    transition:0.3s ease;
+}
+
+.container:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px red;
+}
+
+h2{
+    color:red;
+    font-size:22px;
+    position:relative;
+}
+
+h2::after{
+    content:"";
+    position:absolute;
+    left:15%;
+    bottom:-6px;
+    width:70%;
+    height:3px;
+    background:red;
+}
+
+#clock{
+    font-size:40px;
+    color:white;
+    letter-spacing:5px;
+}
+</style>
+<body>
+    <div class="container">
+        <h2>Digital-clock set-up</h2>
+        <div id="clock">00:00:00</div>
+    </div>
+    <script src="clock.js"></script>
+</body>
+</html>
